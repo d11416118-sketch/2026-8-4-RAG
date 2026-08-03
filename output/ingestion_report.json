@@ -1,0 +1,2521 @@
+{
+  "created_at": "2026-08-03T09:46:54+08:00",
+  "append": false,
+  "input_files": [
+    "data\\產品手冊1.pdf"
+  ],
+  "input_urls": [],
+  "chunk_size": 700,
+  "chunk_overlap": 120,
+  "document_unit_count": 89,
+  "chunk_count": 92,
+  "units_by_source_type": {
+    "pdf": 89
+  },
+  "chunks_by_source_type": {
+    "pdf": 92
+  },
+  "sources": [
+    {
+      "source": "產品手冊1.pdf",
+      "source_type": "pdf",
+      "document_units": 89,
+      "chunks": 92
+    }
+  ],
+  "warnings": [],
+  "ocr_failures": [],
+  "pdf_page_processing": [
+    {
+      "source": "產品手冊1.pdf",
+      "page": 1,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "low_text,high_control_ratio,high_suspicious_ratio,low_printable_ratio,low_quality_score",
+      "ocr_reason_text": "有效文字少於門檻、控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、綜合文字品質分數過低",
+      "original_text_length": 337,
+      "cleaned_original_text_length": 169,
+      "ocr_text_length": 391,
+      "text_quality_score": 0.488208,
+      "control_char_ratio": 0.35503,
+      "suspicious_char_ratio": 0.360947,
+      "printable_char_ratio": 0.64497,
+      "natural_language_ratio": 0.639053,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 2,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 939,
+      "cleaned_original_text_length": 871,
+      "ocr_text_length": 401,
+      "text_quality_score": 0.46513,
+      "control_char_ratio": 0.182549,
+      "suspicious_char_ratio": 0.185993,
+      "printable_char_ratio": 0.817451,
+      "natural_language_ratio": 0.814007,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 3,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 847,
+      "cleaned_original_text_length": 778,
+      "ocr_text_length": 421,
+      "text_quality_score": 0.463505,
+      "control_char_ratio": 0.150386,
+      "suspicious_char_ratio": 0.304627,
+      "printable_char_ratio": 0.849614,
+      "natural_language_ratio": 0.695373,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 4,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,low_natural_language_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、可列印自然語言文字比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 970,
+      "cleaned_original_text_length": 897,
+      "ocr_text_length": 528,
+      "text_quality_score": 0.318419,
+      "control_char_ratio": 0.361204,
+      "suspicious_char_ratio": 0.481605,
+      "printable_char_ratio": 0.638796,
+      "natural_language_ratio": 0.518395,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 5,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 440,
+      "cleaned_original_text_length": 359,
+      "ocr_text_length": 292,
+      "text_quality_score": 0.529805,
+      "control_char_ratio": 0.13649,
+      "suspicious_char_ratio": 0.286908,
+      "printable_char_ratio": 0.86351,
+      "natural_language_ratio": 0.713092,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 6,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 298,
+      "cleaned_original_text_length": 222,
+      "ocr_text_length": 148,
+      "text_quality_score": 0.469981,
+      "control_char_ratio": 0.238739,
+      "suspicious_char_ratio": 0.369369,
+      "printable_char_ratio": 0.761261,
+      "natural_language_ratio": 0.630631,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 7,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "low_text,high_control_ratio,high_suspicious_ratio,low_printable_ratio,low_natural_language_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "有效文字少於門檻、控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、可列印自然語言文字比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 294,
+      "cleaned_original_text_length": 243,
+      "ocr_text_length": 105,
+      "text_quality_score": 0.292152,
+      "control_char_ratio": 0.288066,
+      "suspicious_char_ratio": 0.576132,
+      "printable_char_ratio": 0.711934,
+      "natural_language_ratio": 0.423868,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 8,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "low_text,high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "有效文字少於門檻、控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 362,
+      "cleaned_original_text_length": 243,
+      "ocr_text_length": 170,
+      "text_quality_score": 0.360553,
+      "control_char_ratio": 0.201646,
+      "suspicious_char_ratio": 0.427984,
+      "printable_char_ratio": 0.798354,
+      "natural_language_ratio": 0.572016,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 9,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 380,
+      "cleaned_original_text_length": 294,
+      "ocr_text_length": 186,
+      "text_quality_score": 0.550024,
+      "control_char_ratio": 0.12585,
+      "suspicious_char_ratio": 0.193878,
+      "printable_char_ratio": 0.87415,
+      "natural_language_ratio": 0.806122,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 10,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 237,
+      "cleaned_original_text_length": 162,
+      "ocr_text_length": 120,
+      "text_quality_score": 0.485979,
+      "control_char_ratio": 0.283951,
+      "suspicious_char_ratio": 0.290123,
+      "printable_char_ratio": 0.716049,
+      "natural_language_ratio": 0.709877,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 11,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "low_text,high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "有效文字少於門檻、控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 177,
+      "cleaned_original_text_length": 108,
+      "ocr_text_length": 123,
+      "text_quality_score": 0.453704,
+      "control_char_ratio": 0.351852,
+      "suspicious_char_ratio": 0.361111,
+      "printable_char_ratio": 0.648148,
+      "natural_language_ratio": 0.638889,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 12,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "low_text,high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "有效文字少於門檻、控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 194,
+      "cleaned_original_text_length": 139,
+      "ocr_text_length": 105,
+      "text_quality_score": 0.476824,
+      "control_char_ratio": 0.230216,
+      "suspicious_char_ratio": 0.280576,
+      "printable_char_ratio": 0.769784,
+      "natural_language_ratio": 0.719424,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 13,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "low_text,high_control_ratio,high_suspicious_ratio,low_quality_score",
+      "ocr_reason_text": "有效文字少於門檻、控制字元比例過高、可疑亂碼或特殊符號比例過高、綜合文字品質分數過低",
+      "original_text_length": 177,
+      "cleaned_original_text_length": 101,
+      "ocr_text_length": 115,
+      "text_quality_score": 0.672772,
+      "control_char_ratio": 0.138614,
+      "suspicious_char_ratio": 0.178218,
+      "printable_char_ratio": 0.861386,
+      "natural_language_ratio": 0.821782,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 14,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 452,
+      "cleaned_original_text_length": 349,
+      "ocr_text_length": 218,
+      "text_quality_score": 0.39824,
+      "control_char_ratio": 0.174785,
+      "suspicious_char_ratio": 0.39255,
+      "printable_char_ratio": 0.825215,
+      "natural_language_ratio": 0.60745,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 15,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "low_text,high_control_ratio,high_suspicious_ratio,low_printable_ratio,low_natural_language_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "有效文字少於門檻、控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、可列印自然語言文字比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 236,
+      "cleaned_original_text_length": 154,
+      "ocr_text_length": 81,
+      "text_quality_score": 0.289981,
+      "control_char_ratio": 0.441558,
+      "suspicious_char_ratio": 0.487013,
+      "printable_char_ratio": 0.558442,
+      "natural_language_ratio": 0.512987,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 16,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、綜合文字品質分數過低",
+      "original_text_length": 474,
+      "cleaned_original_text_length": 301,
+      "ocr_text_length": 163,
+      "text_quality_score": 0.45038,
+      "control_char_ratio": 0.405316,
+      "suspicious_char_ratio": 0.41196,
+      "printable_char_ratio": 0.594684,
+      "natural_language_ratio": 0.58804,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 17,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 826,
+      "cleaned_original_text_length": 769,
+      "ocr_text_length": 426,
+      "text_quality_score": 0.491037,
+      "control_char_ratio": 0.231469,
+      "suspicious_char_ratio": 0.254876,
+      "printable_char_ratio": 0.768531,
+      "natural_language_ratio": 0.745124,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 18,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,low_natural_language_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、可列印自然語言文字比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 894,
+      "cleaned_original_text_length": 809,
+      "ocr_text_length": 366,
+      "text_quality_score": 0.315054,
+      "control_char_ratio": 0.309023,
+      "suspicious_char_ratio": 0.50309,
+      "printable_char_ratio": 0.690977,
+      "natural_language_ratio": 0.49691,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 19,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 1020,
+      "cleaned_original_text_length": 914,
+      "ocr_text_length": 551,
+      "text_quality_score": 0.488481,
+      "control_char_ratio": 0.223195,
+      "suspicious_char_ratio": 0.271335,
+      "printable_char_ratio": 0.776805,
+      "natural_language_ratio": 0.728665,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 20,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、綜合文字品質分數過低",
+      "original_text_length": 1375,
+      "cleaned_original_text_length": 1249,
+      "ocr_text_length": 679,
+      "text_quality_score": 0.55354,
+      "control_char_ratio": 0.271417,
+      "suspicious_char_ratio": 0.318655,
+      "printable_char_ratio": 0.728583,
+      "natural_language_ratio": 0.681345,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 21,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,low_natural_language_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、可列印自然語言文字比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 1038,
+      "cleaned_original_text_length": 966,
+      "ocr_text_length": 555,
+      "text_quality_score": 0.388435,
+      "control_char_ratio": 0.167702,
+      "suspicious_char_ratio": 0.463768,
+      "printable_char_ratio": 0.832298,
+      "natural_language_ratio": 0.536232,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 22,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,low_natural_language_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、可列印自然語言文字比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 1064,
+      "cleaned_original_text_length": 988,
+      "ocr_text_length": 515,
+      "text_quality_score": 0.305588,
+      "control_char_ratio": 0.215587,
+      "suspicious_char_ratio": 0.546559,
+      "printable_char_ratio": 0.784413,
+      "natural_language_ratio": 0.453441,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 23,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 1426,
+      "cleaned_original_text_length": 1347,
+      "ocr_text_length": 538,
+      "text_quality_score": 0.439903,
+      "control_char_ratio": 0.195991,
+      "suspicious_char_ratio": 0.394952,
+      "printable_char_ratio": 0.804009,
+      "natural_language_ratio": 0.605048,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 24,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,low_natural_language_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、可列印自然語言文字比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 760,
+      "cleaned_original_text_length": 688,
+      "ocr_text_length": 404,
+      "text_quality_score": 0.35407,
+      "control_char_ratio": 0.18314,
+      "suspicious_char_ratio": 0.457849,
+      "printable_char_ratio": 0.81686,
+      "natural_language_ratio": 0.542151,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 25,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 1307,
+      "cleaned_original_text_length": 1237,
+      "ocr_text_length": 529,
+      "text_quality_score": 0.432775,
+      "control_char_ratio": 0.178658,
+      "suspicious_char_ratio": 0.407437,
+      "printable_char_ratio": 0.821342,
+      "natural_language_ratio": 0.592563,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 26,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 1005,
+      "cleaned_original_text_length": 936,
+      "ocr_text_length": 603,
+      "text_quality_score": 0.403747,
+      "control_char_ratio": 0.159188,
+      "suspicious_char_ratio": 0.430556,
+      "printable_char_ratio": 0.840812,
+      "natural_language_ratio": 0.569444,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 27,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 1278,
+      "cleaned_original_text_length": 1198,
+      "ocr_text_length": 576,
+      "text_quality_score": 0.416164,
+      "control_char_ratio": 0.182805,
+      "suspicious_char_ratio": 0.421536,
+      "printable_char_ratio": 0.817195,
+      "natural_language_ratio": 0.578464,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 28,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,low_natural_language_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、可列印自然語言文字比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 907,
+      "cleaned_original_text_length": 832,
+      "ocr_text_length": 486,
+      "text_quality_score": 0.35977,
+      "control_char_ratio": 0.161058,
+      "suspicious_char_ratio": 0.46875,
+      "printable_char_ratio": 0.838942,
+      "natural_language_ratio": 0.53125,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 29,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,low_natural_language_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、可列印自然語言文字比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 464,
+      "cleaned_original_text_length": 401,
+      "ocr_text_length": 239,
+      "text_quality_score": 0.364713,
+      "control_char_ratio": 0.174564,
+      "suspicious_char_ratio": 0.471322,
+      "printable_char_ratio": 0.825436,
+      "natural_language_ratio": 0.528678,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 30,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,low_natural_language_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、可列印自然語言文字比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 807,
+      "cleaned_original_text_length": 712,
+      "ocr_text_length": 388,
+      "text_quality_score": 0.369743,
+      "control_char_ratio": 0.238764,
+      "suspicious_char_ratio": 0.456461,
+      "printable_char_ratio": 0.761236,
+      "natural_language_ratio": 0.543539,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 31,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,low_natural_language_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、可列印自然語言文字比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 1338,
+      "cleaned_original_text_length": 1274,
+      "ocr_text_length": 627,
+      "text_quality_score": 0.345431,
+      "control_char_ratio": 0.214286,
+      "suspicious_char_ratio": 0.461538,
+      "printable_char_ratio": 0.785714,
+      "natural_language_ratio": 0.538462,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 32,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,low_natural_language_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、可列印自然語言文字比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 824,
+      "cleaned_original_text_length": 759,
+      "ocr_text_length": 388,
+      "text_quality_score": 0.372341,
+      "control_char_ratio": 0.155468,
+      "suspicious_char_ratio": 0.475626,
+      "printable_char_ratio": 0.844532,
+      "natural_language_ratio": 0.524374,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 33,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,low_natural_language_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、可列印自然語言文字比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 396,
+      "cleaned_original_text_length": 333,
+      "ocr_text_length": 150,
+      "text_quality_score": 0.351587,
+      "control_char_ratio": 0.198198,
+      "suspicious_char_ratio": 0.477477,
+      "printable_char_ratio": 0.801802,
+      "natural_language_ratio": 0.522523,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 34,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 327,
+      "cleaned_original_text_length": 251,
+      "ocr_text_length": 191,
+      "text_quality_score": 0.419693,
+      "control_char_ratio": 0.346614,
+      "suspicious_char_ratio": 0.358566,
+      "printable_char_ratio": 0.653386,
+      "natural_language_ratio": 0.641434,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 35,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "low_text,high_control_ratio,high_suspicious_ratio,low_printable_ratio,low_natural_language_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "有效文字少於門檻、控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、可列印自然語言文字比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 606,
+      "cleaned_original_text_length": 545,
+      "ocr_text_length": 175,
+      "text_quality_score": 0.261547,
+      "control_char_ratio": 0.207339,
+      "suspicious_char_ratio": 0.609174,
+      "printable_char_ratio": 0.792661,
+      "natural_language_ratio": 0.390826,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 36,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 976,
+      "cleaned_original_text_length": 914,
+      "ocr_text_length": 526,
+      "text_quality_score": 0.571389,
+      "control_char_ratio": 0.101751,
+      "suspicious_char_ratio": 0.191466,
+      "printable_char_ratio": 0.898249,
+      "natural_language_ratio": 0.808534,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 37,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,low_natural_language_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、可列印自然語言文字比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 722,
+      "cleaned_original_text_length": 670,
+      "ocr_text_length": 441,
+      "text_quality_score": 0.252783,
+      "control_char_ratio": 0.380597,
+      "suspicious_char_ratio": 0.547761,
+      "printable_char_ratio": 0.619403,
+      "natural_language_ratio": 0.452239,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 38,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,low_natural_language_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、可列印自然語言文字比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 1242,
+      "cleaned_original_text_length": 1170,
+      "ocr_text_length": 673,
+      "text_quality_score": 0.358059,
+      "control_char_ratio": 0.295726,
+      "suspicious_char_ratio": 0.457265,
+      "printable_char_ratio": 0.704274,
+      "natural_language_ratio": 0.542735,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 39,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 1081,
+      "cleaned_original_text_length": 996,
+      "ocr_text_length": 460,
+      "text_quality_score": 0.521185,
+      "control_char_ratio": 0.188755,
+      "suspicious_char_ratio": 0.272088,
+      "printable_char_ratio": 0.811245,
+      "natural_language_ratio": 0.727912,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 40,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 959,
+      "cleaned_original_text_length": 885,
+      "ocr_text_length": 473,
+      "text_quality_score": 0.389161,
+      "control_char_ratio": 0.307345,
+      "suspicious_char_ratio": 0.39435,
+      "printable_char_ratio": 0.692655,
+      "natural_language_ratio": 0.60565,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 41,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,low_natural_language_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、可列印自然語言文字比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 1028,
+      "cleaned_original_text_length": 933,
+      "ocr_text_length": 376,
+      "text_quality_score": 0.299678,
+      "control_char_ratio": 0.247588,
+      "suspicious_char_ratio": 0.551983,
+      "printable_char_ratio": 0.752412,
+      "natural_language_ratio": 0.448017,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 42,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 766,
+      "cleaned_original_text_length": 680,
+      "ocr_text_length": 370,
+      "text_quality_score": 0.376082,
+      "control_char_ratio": 0.213235,
+      "suspicious_char_ratio": 0.413235,
+      "printable_char_ratio": 0.786765,
+      "natural_language_ratio": 0.586765,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 43,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 392,
+      "cleaned_original_text_length": 323,
+      "ocr_text_length": 180,
+      "text_quality_score": 0.415104,
+      "control_char_ratio": 0.216718,
+      "suspicious_char_ratio": 0.383901,
+      "printable_char_ratio": 0.783282,
+      "natural_language_ratio": 0.616099,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 44,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,low_natural_language_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、可列印自然語言文字比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 764,
+      "cleaned_original_text_length": 674,
+      "ocr_text_length": 381,
+      "text_quality_score": 0.320284,
+      "control_char_ratio": 0.335312,
+      "suspicious_char_ratio": 0.452522,
+      "printable_char_ratio": 0.664688,
+      "natural_language_ratio": 0.547478,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 45,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,low_natural_language_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、可列印自然語言文字比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 971,
+      "cleaned_original_text_length": 890,
+      "ocr_text_length": 515,
+      "text_quality_score": 0.355915,
+      "control_char_ratio": 0.252809,
+      "suspicious_char_ratio": 0.453933,
+      "printable_char_ratio": 0.747191,
+      "natural_language_ratio": 0.546067,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 46,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,low_natural_language_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、可列印自然語言文字比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 1562,
+      "cleaned_original_text_length": 1489,
+      "ocr_text_length": 823,
+      "text_quality_score": 0.347534,
+      "control_char_ratio": 0.271323,
+      "suspicious_char_ratio": 0.463398,
+      "printable_char_ratio": 0.728677,
+      "natural_language_ratio": 0.536602,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 47,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 1480,
+      "cleaned_original_text_length": 1399,
+      "ocr_text_length": 708,
+      "text_quality_score": 0.355999,
+      "control_char_ratio": 0.26376,
+      "suspicious_char_ratio": 0.4203,
+      "printable_char_ratio": 0.73624,
+      "natural_language_ratio": 0.5797,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 48,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 1059,
+      "cleaned_original_text_length": 943,
+      "ocr_text_length": 565,
+      "text_quality_score": 0.407294,
+      "control_char_ratio": 0.28632,
+      "suspicious_char_ratio": 0.396607,
+      "printable_char_ratio": 0.71368,
+      "natural_language_ratio": 0.603393,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 49,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 1343,
+      "cleaned_original_text_length": 1261,
+      "ocr_text_length": 580,
+      "text_quality_score": 0.456299,
+      "control_char_ratio": 0.198255,
+      "suspicious_char_ratio": 0.324346,
+      "printable_char_ratio": 0.801745,
+      "natural_language_ratio": 0.675654,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 50,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 737,
+      "cleaned_original_text_length": 664,
+      "ocr_text_length": 284,
+      "text_quality_score": 0.427732,
+      "control_char_ratio": 0.225904,
+      "suspicious_char_ratio": 0.376506,
+      "printable_char_ratio": 0.774096,
+      "natural_language_ratio": 0.623494,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 51,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,low_natural_language_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、可列印自然語言文字比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 418,
+      "cleaned_original_text_length": 371,
+      "ocr_text_length": 314,
+      "text_quality_score": 0.348518,
+      "control_char_ratio": 0.320755,
+      "suspicious_char_ratio": 0.466307,
+      "printable_char_ratio": 0.679245,
+      "natural_language_ratio": 0.533693,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 52,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,low_natural_language_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、可列印自然語言文字比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 483,
+      "cleaned_original_text_length": 403,
+      "ocr_text_length": 261,
+      "text_quality_score": 0.312123,
+      "control_char_ratio": 0.235732,
+      "suspicious_char_ratio": 0.513648,
+      "printable_char_ratio": 0.764268,
+      "natural_language_ratio": 0.486352,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 53,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 522,
+      "cleaned_original_text_length": 464,
+      "ocr_text_length": 299,
+      "text_quality_score": 0.535884,
+      "control_char_ratio": 0.161638,
+      "suspicious_char_ratio": 0.24569,
+      "printable_char_ratio": 0.838362,
+      "natural_language_ratio": 0.75431,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 54,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 635,
+      "cleaned_original_text_length": 555,
+      "ocr_text_length": 385,
+      "text_quality_score": 0.366782,
+      "control_char_ratio": 0.324324,
+      "suspicious_char_ratio": 0.401802,
+      "printable_char_ratio": 0.675676,
+      "natural_language_ratio": 0.598198,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 55,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 1085,
+      "cleaned_original_text_length": 1019,
+      "ocr_text_length": 599,
+      "text_quality_score": 0.405236,
+      "control_char_ratio": 0.176644,
+      "suspicious_char_ratio": 0.415113,
+      "printable_char_ratio": 0.823356,
+      "natural_language_ratio": 0.584887,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 56,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 1010,
+      "cleaned_original_text_length": 903,
+      "ocr_text_length": 455,
+      "text_quality_score": 0.383927,
+      "control_char_ratio": 0.218162,
+      "suspicious_char_ratio": 0.430786,
+      "printable_char_ratio": 0.781838,
+      "natural_language_ratio": 0.569214,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 57,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 618,
+      "cleaned_original_text_length": 553,
+      "ocr_text_length": 439,
+      "text_quality_score": 0.502635,
+      "control_char_ratio": 0.110307,
+      "suspicious_char_ratio": 0.280289,
+      "printable_char_ratio": 0.889693,
+      "natural_language_ratio": 0.719711,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 58,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 753,
+      "cleaned_original_text_length": 655,
+      "ocr_text_length": 356,
+      "text_quality_score": 0.486554,
+      "control_char_ratio": 0.164885,
+      "suspicious_char_ratio": 0.296183,
+      "printable_char_ratio": 0.835115,
+      "natural_language_ratio": 0.703817,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 59,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 380,
+      "cleaned_original_text_length": 303,
+      "ocr_text_length": 148,
+      "text_quality_score": 0.55429,
+      "control_char_ratio": 0.09571,
+      "suspicious_char_ratio": 0.260726,
+      "printable_char_ratio": 0.90429,
+      "natural_language_ratio": 0.739274,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 60,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、綜合文字品質分數過低",
+      "original_text_length": 348,
+      "cleaned_original_text_length": 284,
+      "ocr_text_length": 221,
+      "text_quality_score": 0.653873,
+      "control_char_ratio": 0.176056,
+      "suspicious_char_ratio": 0.190141,
+      "printable_char_ratio": 0.823944,
+      "natural_language_ratio": 0.809859,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 61,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 510,
+      "cleaned_original_text_length": 450,
+      "ocr_text_length": 400,
+      "text_quality_score": 0.423111,
+      "control_char_ratio": 0.262222,
+      "suspicious_char_ratio": 0.404444,
+      "printable_char_ratio": 0.737778,
+      "natural_language_ratio": 0.595556,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 62,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "low_text,high_control_ratio,high_suspicious_ratio,low_printable_ratio,low_natural_language_ratio,low_quality_score",
+      "ocr_reason_text": "有效文字少於門檻、控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、可列印自然語言文字比例過低、綜合文字品質分數過低",
+      "original_text_length": 280,
+      "cleaned_original_text_length": 233,
+      "ocr_text_length": 221,
+      "text_quality_score": 0.422685,
+      "control_char_ratio": 0.175966,
+      "suspicious_char_ratio": 0.596567,
+      "printable_char_ratio": 0.824034,
+      "natural_language_ratio": 0.403433,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 63,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 359,
+      "cleaned_original_text_length": 300,
+      "ocr_text_length": 220,
+      "text_quality_score": 0.509667,
+      "control_char_ratio": 0.253333,
+      "suspicious_char_ratio": 0.256667,
+      "printable_char_ratio": 0.746667,
+      "natural_language_ratio": 0.743333,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 64,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "low_text,high_control_ratio,high_suspicious_ratio,low_printable_ratio,low_natural_language_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "有效文字少於門檻、控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、可列印自然語言文字比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 171,
+      "cleaned_original_text_length": 108,
+      "ocr_text_length": 93,
+      "text_quality_score": 0.234987,
+      "control_char_ratio": 0.583333,
+      "suspicious_char_ratio": 0.583333,
+      "printable_char_ratio": 0.416667,
+      "natural_language_ratio": 0.416667,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 65,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、綜合文字品質分數過低",
+      "original_text_length": 686,
+      "cleaned_original_text_length": 615,
+      "ocr_text_length": 403,
+      "text_quality_score": 0.544309,
+      "control_char_ratio": 0.182114,
+      "suspicious_char_ratio": 0.430894,
+      "printable_char_ratio": 0.817886,
+      "natural_language_ratio": 0.569106,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 66,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "low_text,high_control_ratio,high_suspicious_ratio,low_printable_ratio,low_natural_language_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "有效文字少於門檻、控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、可列印自然語言文字比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 319,
+      "cleaned_original_text_length": 252,
+      "ocr_text_length": 207,
+      "text_quality_score": 0.267149,
+      "control_char_ratio": 0.337302,
+      "suspicious_char_ratio": 0.547619,
+      "printable_char_ratio": 0.662698,
+      "natural_language_ratio": 0.452381,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 67,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 325,
+      "cleaned_original_text_length": 260,
+      "ocr_text_length": 190,
+      "text_quality_score": 0.446236,
+      "control_char_ratio": 0.288462,
+      "suspicious_char_ratio": 0.292308,
+      "printable_char_ratio": 0.711538,
+      "natural_language_ratio": 0.707692,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 68,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 1011,
+      "cleaned_original_text_length": 903,
+      "ocr_text_length": 500,
+      "text_quality_score": 0.573264,
+      "control_char_ratio": 0.142857,
+      "suspicious_char_ratio": 0.146179,
+      "printable_char_ratio": 0.857143,
+      "natural_language_ratio": 0.853821,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 69,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 571,
+      "cleaned_original_text_length": 477,
+      "ocr_text_length": 251,
+      "text_quality_score": 0.509284,
+      "control_char_ratio": 0.207547,
+      "suspicious_char_ratio": 0.268344,
+      "printable_char_ratio": 0.792453,
+      "natural_language_ratio": 0.731656,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 70,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,low_natural_language_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、可列印自然語言文字比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 542,
+      "cleaned_original_text_length": 473,
+      "ocr_text_length": 303,
+      "text_quality_score": 0.327816,
+      "control_char_ratio": 0.226216,
+      "suspicious_char_ratio": 0.4926,
+      "printable_char_ratio": 0.773784,
+      "natural_language_ratio": 0.5074,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 71,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 411,
+      "cleaned_original_text_length": 343,
+      "ocr_text_length": 265,
+      "text_quality_score": 0.527676,
+      "control_char_ratio": 0.186589,
+      "suspicious_char_ratio": 0.19242,
+      "printable_char_ratio": 0.813411,
+      "natural_language_ratio": 0.80758,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 72,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 455,
+      "cleaned_original_text_length": 411,
+      "ocr_text_length": 217,
+      "text_quality_score": 0.350504,
+      "control_char_ratio": 0.226277,
+      "suspicious_char_ratio": 0.425791,
+      "printable_char_ratio": 0.773723,
+      "natural_language_ratio": 0.574209,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 73,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 484,
+      "cleaned_original_text_length": 344,
+      "ocr_text_length": 221,
+      "text_quality_score": 0.485444,
+      "control_char_ratio": 0.223837,
+      "suspicious_char_ratio": 0.287791,
+      "printable_char_ratio": 0.776163,
+      "natural_language_ratio": 0.712209,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 74,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,low_natural_language_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、可列印自然語言文字比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 500,
+      "cleaned_original_text_length": 426,
+      "ocr_text_length": 315,
+      "text_quality_score": 0.327465,
+      "control_char_ratio": 0.29108,
+      "suspicious_char_ratio": 0.478873,
+      "printable_char_ratio": 0.70892,
+      "natural_language_ratio": 0.521127,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 75,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "low_text,high_control_ratio,high_suspicious_ratio,low_printable_ratio,low_natural_language_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "有效文字少於門檻、控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、可列印自然語言文字比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 224,
+      "cleaned_original_text_length": 195,
+      "ocr_text_length": 124,
+      "text_quality_score": 0.284066,
+      "control_char_ratio": 0.307692,
+      "suspicious_char_ratio": 0.589744,
+      "printable_char_ratio": 0.692308,
+      "natural_language_ratio": 0.410256,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 76,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "low_text,high_control_ratio,high_suspicious_ratio,low_printable_ratio,low_natural_language_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "有效文字少於門檻、控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、可列印自然語言文字比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 194,
+      "cleaned_original_text_length": 127,
+      "ocr_text_length": 183,
+      "text_quality_score": 0.378121,
+      "control_char_ratio": 0.251969,
+      "suspicious_char_ratio": 0.464567,
+      "printable_char_ratio": 0.748031,
+      "natural_language_ratio": 0.535433,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 77,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "low_text,high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "有效文字少於門檻、控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 211,
+      "cleaned_original_text_length": 176,
+      "ocr_text_length": 127,
+      "text_quality_score": 0.292979,
+      "control_char_ratio": 0.323864,
+      "suspicious_char_ratio": 0.4375,
+      "printable_char_ratio": 0.676136,
+      "natural_language_ratio": 0.5625,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 78,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "low_text,high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "有效文字少於門檻、控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 310,
+      "cleaned_original_text_length": 240,
+      "ocr_text_length": 224,
+      "text_quality_score": 0.358185,
+      "control_char_ratio": 0.270833,
+      "suspicious_char_ratio": 0.4375,
+      "printable_char_ratio": 0.729167,
+      "natural_language_ratio": 0.5625,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 79,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "low_text,high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "有效文字少於門檻、控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 169,
+      "cleaned_original_text_length": 146,
+      "ocr_text_length": 105,
+      "text_quality_score": 0.358317,
+      "control_char_ratio": 0.342466,
+      "suspicious_char_ratio": 0.424658,
+      "printable_char_ratio": 0.657534,
+      "natural_language_ratio": 0.575342,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 80,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 1014,
+      "cleaned_original_text_length": 949,
+      "ocr_text_length": 403,
+      "text_quality_score": 0.46044,
+      "control_char_ratio": 0.277134,
+      "suspicious_char_ratio": 0.362487,
+      "printable_char_ratio": 0.722866,
+      "natural_language_ratio": 0.637513,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 81,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 890,
+      "cleaned_original_text_length": 835,
+      "ocr_text_length": 397,
+      "text_quality_score": 0.41882,
+      "control_char_ratio": 0.245509,
+      "suspicious_char_ratio": 0.401198,
+      "printable_char_ratio": 0.754491,
+      "natural_language_ratio": 0.598802,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 82,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 346,
+      "cleaned_original_text_length": 277,
+      "ocr_text_length": 101,
+      "text_quality_score": 0.437468,
+      "control_char_ratio": 0.245487,
+      "suspicious_char_ratio": 0.407942,
+      "printable_char_ratio": 0.754513,
+      "natural_language_ratio": 0.592058,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 83,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、綜合文字品質分數過低",
+      "original_text_length": 576,
+      "cleaned_original_text_length": 478,
+      "ocr_text_length": 299,
+      "text_quality_score": 0.633338,
+      "control_char_ratio": 0.140167,
+      "suspicious_char_ratio": 0.207113,
+      "printable_char_ratio": 0.859833,
+      "natural_language_ratio": 0.792887,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 84,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、綜合文字品質分數過低",
+      "original_text_length": 1289,
+      "cleaned_original_text_length": 1178,
+      "ocr_text_length": 542,
+      "text_quality_score": 0.71562,
+      "control_char_ratio": 0.10017,
+      "suspicious_char_ratio": 0.136672,
+      "printable_char_ratio": 0.89983,
+      "natural_language_ratio": 0.863328,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 85,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、綜合文字品質分數過低",
+      "original_text_length": 1384,
+      "cleaned_original_text_length": 1282,
+      "ocr_text_length": 670,
+      "text_quality_score": 0.661349,
+      "control_char_ratio": 0.125585,
+      "suspicious_char_ratio": 0.196568,
+      "printable_char_ratio": 0.874415,
+      "natural_language_ratio": 0.803432,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 86,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、綜合文字品質分數過低",
+      "original_text_length": 1122,
+      "cleaned_original_text_length": 1030,
+      "ocr_text_length": 846,
+      "text_quality_score": 0.716699,
+      "control_char_ratio": 0.097087,
+      "suspicious_char_ratio": 0.141748,
+      "printable_char_ratio": 0.902913,
+      "natural_language_ratio": 0.858252,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 87,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,low_natural_language_ratio,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、可列印自然語言文字比例過低、綜合文字品質分數過低",
+      "original_text_length": 514,
+      "cleaned_original_text_length": 469,
+      "ocr_text_length": 305,
+      "text_quality_score": 0.507082,
+      "control_char_ratio": 0.17484,
+      "suspicious_char_ratio": 0.45629,
+      "printable_char_ratio": 0.82516,
+      "natural_language_ratio": 0.54371,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 88,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "high_control_ratio,high_suspicious_ratio,low_printable_ratio,meaningless_single_char_noise,low_quality_score",
+      "ocr_reason_text": "控制字元比例過高、可疑亂碼或特殊符號比例過高、可列印字元比例過低、大量無意義單字元或亂碼、綜合文字品質分數過低",
+      "original_text_length": 433,
+      "cleaned_original_text_length": 402,
+      "ocr_text_length": 236,
+      "text_quality_score": 0.527576,
+      "control_char_ratio": 0.208955,
+      "suspicious_char_ratio": 0.216418,
+      "printable_char_ratio": 0.791045,
+      "natural_language_ratio": 0.783582,
+      "ocr_error": ""
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 89,
+      "method": "ocr",
+      "ocr_attempted": true,
+      "ocr_used": true,
+      "ocr_status": "success",
+      "ocr_reason": "low_text",
+      "ocr_reason_text": "有效文字少於門檻",
+      "original_text_length": 100,
+      "cleaned_original_text_length": 16,
+      "ocr_text_length": 27,
+      "text_quality_score": 1.0,
+      "control_char_ratio": 0.0,
+      "suspicious_char_ratio": 0.0,
+      "printable_char_ratio": 1.0,
+      "natural_language_ratio": 1.0,
+      "ocr_error": ""
+    }
+  ],
+  "pages_using_text_extraction": [],
+  "pages_ocr_low_text": [
+    {
+      "source": "產品手冊1.pdf",
+      "page": 1
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 7
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 8
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 11
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 12
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 13
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 15
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 35
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 62
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 64
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 66
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 75
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 76
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 77
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 78
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 79
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 89
+    }
+  ],
+  "pages_ocr_garbled_text": [
+    {
+      "source": "產品手冊1.pdf",
+      "page": 1
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 2
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 3
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 4
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 5
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 6
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 7
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 8
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 9
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 10
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 11
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 12
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 13
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 14
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 15
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 16
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 17
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 18
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 19
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 20
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 21
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 22
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 23
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 24
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 25
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 26
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 27
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 28
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 29
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 30
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 31
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 32
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 33
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 34
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 35
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 36
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 37
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 38
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 39
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 40
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 41
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 42
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 43
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 44
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 45
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 46
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 47
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 48
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 49
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 50
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 51
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 52
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 53
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 54
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 55
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 56
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 57
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 58
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 59
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 60
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 61
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 62
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 63
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 64
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 65
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 66
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 67
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 68
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 69
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 70
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 71
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 72
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 73
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 74
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 75
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 76
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 77
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 78
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 79
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 80
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 81
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 82
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 83
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 84
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 85
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 86
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 87
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 88
+    }
+  ],
+  "ocr_success_pages": [
+    {
+      "source": "產品手冊1.pdf",
+      "page": 1
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 2
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 3
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 4
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 5
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 6
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 7
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 8
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 9
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 10
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 11
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 12
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 13
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 14
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 15
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 16
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 17
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 18
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 19
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 20
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 21
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 22
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 23
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 24
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 25
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 26
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 27
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 28
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 29
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 30
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 31
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 32
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 33
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 34
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 35
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 36
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 37
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 38
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 39
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 40
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 41
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 42
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 43
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 44
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 45
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 46
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 47
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 48
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 49
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 50
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 51
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 52
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 53
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 54
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 55
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 56
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 57
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 58
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 59
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 60
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 61
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 62
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 63
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 64
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 65
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 66
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 67
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 68
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 69
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 70
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 71
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 72
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 73
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 74
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 75
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 76
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 77
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 78
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 79
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 80
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 81
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 82
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 83
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 84
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 85
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 86
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 87
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 88
+    },
+    {
+      "source": "產品手冊1.pdf",
+      "page": 89
+    }
+  ],
+  "ocr_failure_pages": [],
+  "supported_extensions": [
+    ".bmp",
+    ".csv",
+    ".docx",
+    ".jpeg",
+    ".jpg",
+    ".json",
+    ".markdown",
+    ".md",
+    ".pdf",
+    ".png",
+    ".tif",
+    ".tiff",
+    ".txt",
+    ".webp"
+  ]
+}

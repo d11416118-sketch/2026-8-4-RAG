@@ -1,0 +1,13 @@
+來源檔案：product_manual.pdf
+來源路徑：data\product_manual.pdf
+總頁數：5
+有效頁數：5
+空白頁數：0
+抽取失敗頁數：0
+總字數（清理後）：3303
+Chunk 數量：9
+最短 Chunk：162
+最長 Chunk：680
+平均長度：419.67
+chunk_size：700
+chunk_overlap：120

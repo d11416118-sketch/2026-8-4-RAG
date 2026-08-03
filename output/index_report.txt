@@ -1,0 +1,6 @@
+Embedding 模型：batiai/qwen3-embedding:4b
+向量維度：2560
+索引 Chunk 數量：92
+Collection 名稱：product_knowledge
+Chroma 儲存位置：C:\Users\fsc28\Desktop\RAGtest\storage\chroma
+建立時間：2026-08-03T09:59:27+08:00
